@@ -63,7 +63,7 @@ export class LivroController {
             return res.status(404).json({ mensagem: "Livro não encontrado." });
         }
 
-        await LivroRepository.detele(id);
+        await LivroRepository.delete(id);
 
         return res.status(204).send();
     }

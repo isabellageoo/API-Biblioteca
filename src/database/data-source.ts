@@ -1,11 +1,11 @@
 import "reflect-metadata";
-import { Datasource } from "typeorm";
+import { DataSource } from "typeorm";
 import { Livro } from "../entity/Livro";
 
 export const AppDataSource = new DataSource({
     type: "sqlite",
     database: "biblioteca.db",
-    synchorize: true,
+    synchronize: true,
     logging: false,
     entities: [Livro,]
 });

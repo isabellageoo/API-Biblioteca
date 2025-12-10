@@ -1,22 +1,22 @@
-import { Entity, PrimaryGeneratedColumn, Column }from "typeorm";
+import { Entity, PrimaryGeneratedColumn, Column } from "typeorm";
 
 @Entity()
 export class Livro {
     @PrimaryGeneratedColumn()
-    id: number;
+    id!: number;
 
     @Column()
-    titulo: string;
+    titulo!: string;
 
     @Column()
-    autor: string;
+    autor!: string;
 
     @Column()
-    isbn: string;
+    isbn!: string;
 
     @Column()
-    anoPublicacao: number;
+    anoPublicacao!: number;
 
     @Column({ default: true })
-    disponivel: boolean;
+    disponivel!: boolean;
 }
